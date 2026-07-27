@@ -279,51 +279,43 @@ http://localhost:8000/docs
 
 ## Home Screen
 
-![Home](screenshots/home.png)
+![Home](Screenshots/home.png)
 
 ---
 
 ## AI Interaction
 
-![Interaction](screenshots/interaction.png)
+![Interaction](Screenshots/interaction-filled.png)
 
 ---
 
 ## Interaction History
 
-![History](screenshots/history.png)
+![History](Screenshots/history-tool.png)
 
 ---
 
 ## Next Best Action
 
-![Next Best Action](screenshots/next-best-action.png)
-
----
-
-## CRM Summary
-
-![Summary](screenshots/summary.png)
+![Next Best Action](Screenshots/next-best-action.png)
 
 ---
 
 ## PostgreSQL Database
 
-![Database](screenshots/database.png)
+![Database](Screenshots/database.png)
 
 ---
 
 ## Docker Containers
 
-![Docker](screenshots/docker.png)
+![Docker](Screenshots/docker-containers.png)
 
 ---
 
 ## Swagger API
 
-![Swagger](screenshots/swagger.png)
-
----
+## ![Swagger](Screenshots/swagger.png)
 
 # Future Improvements
 
